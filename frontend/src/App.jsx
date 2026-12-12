@@ -16,7 +16,7 @@ import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 
 import Login from "./pages/Login";
-import Signup from "./pages/Signup";
+import Signup from "./pages/signup";
 
 function ProtectedRoute({ children }) {
   const { user, authLoading } = useAppContext();
